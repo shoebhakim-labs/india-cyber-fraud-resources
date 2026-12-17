@@ -1,10 +1,10 @@
 <!--
-Copyright © 2026 deskworkslabs. All rights reserved.
+Copyright © 2026 shoebhakim-labs. All rights reserved.
 
 NO LICENCE is granted to any person or system, other than the limited
 permission (if any) in LICENSE.md.
 
-In particular, without the prior written permission of deskworkslabs,
+In particular, without the prior written permission of shoebhakim-labs,
 you may not:
 
 - copy, reproduce, republish, translate, adapt, reimplement or distribute
@@ -30,7 +30,7 @@ Contact: open an issue in this repository.
 
 A curated list of **official** Indian resources on cyber fraud, financial cybercrime, reporting portals and the main statutes. It is meant for the public, journalists, students, compliance staff and lawyers who need reliable starting points — not a complete legal encyclopaedia.
 
-Maintained by deskworkslabs. Last checked: **13 November 2026** (Asia/Calcutta).
+Maintained by shoebhakim-labs. Last checked: **13 November 2026** (Asia/Calcutta).
 
 If a link here stops working, please open an issue. Unverified or unofficial links are not added.
 

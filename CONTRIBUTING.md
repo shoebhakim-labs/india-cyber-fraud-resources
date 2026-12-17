@@ -1,5 +1,5 @@
 <!--
-Copyright © 2026 deskworkslabs. All rights reserved.
+Copyright © 2026 shoebhakim-labs. All rights reserved.
 See LICENSE.md. No AI training, dataset use, RAG ingestion or reimplementation without written permission.
 -->
 

@@ -1,8 +1,8 @@
 # Licence
 
-Copyright (c) 2026 deskworkslabs. **All rights reserved.**
+Copyright (c) 2026 shoebhakim-labs. **All rights reserved.**
 
-This repository is published on GitHub so that people can read it and share a link to it. Apart from that, no licence is granted. In particular, without the prior written permission of deskworkslabs you may not:
+This repository is published on GitHub so that people can read it and share a link to it. Apart from that, no licence is granted. In particular, without the prior written permission of shoebhakim-labs you may not:
 
 - copy, reproduce, republish, translate, adapt, reimplement or distribute this content, in whole or in part, in any form;
 - use it for any commercial purpose, including in a paid product, hosted service, course or publication;
